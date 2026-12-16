@@ -24,40 +24,6 @@
 
 **Countries visited (16):** 🇦🇺 🇨🇦 🇨🇳 🇫🇷 🇩🇪 🇭🇰 🇮🇪 🇮🇹 🇯🇵 🇲🇽 🇶🇦 🇷🇺 🇰🇷 🇨🇭 🇬🇧 🇺🇸
 
-<details>
-<summary><b>🛩️ The hangar</b>: every aircraft type I've flown</summary>
-
-| Aircraft | Flights |
-|----------|--------:|
-| Boeing 737-800 | 22 |
-| Boeing 777-300 ER | 13 |
-| Boeing 737-700 | 11 |
-| Embraer 175 | 10 |
-| Boeing 737-900ER | 9 |
-| Boeing 787-9 | 8 |
-| Airbus A321 | 7 |
-| Airbus A350-900 | 7 |
-| Airbus A320 | 5 |
-| Airbus A330-200 | 4 |
-| Bombardier CRJ200 | 4 |
-| Airbus A321neo | 4 |
-| Boeing 737 MAX 9 | 4 |
-| Boeing 787-8 | 3 |
-| Bombardier CRJ900 | 3 |
-| Airbus A330-300 | 3 |
-| Boeing 787-10 | 2 |
-| Airbus A319 | 2 |
-| Airbus A350-1000 | 2 |
-| Boeing 737 MAX 8 | 2 |
-| Boeing 757-300 | 1 |
-| Boeing 767-300 | 1 |
-| DHC-8-400 Dash 8Q | 1 |
-| Airbus A340-300 | 1 |
-| Airbus A330-900neo | 1 |
-| Boeing 717-200 | 1 |
-| Embraer 170 | 1 |
-| Boeing 777-200 ER | 1 |
-| Airbus A320neo | 1 |
 
 </details>
 
@@ -111,54 +77,6 @@ Also: ANC · BDL · BNE · BOS · CAN · CDG · CLT · CMH · CTU · DCA · DEN 
 | Tibet Airlines (TV) | 1 | 1,015 |
 | Spring Airlines (9C) | 1 | 693 |
 
-</details>
-
-## 📈 By the Numbers
-
-```mermaid
-%%{init: {"xyChart": {"height": 340}, "themeVariables": {"xyChart": {"plotColorPalette": "#4169E1, #F59E0B"}}}}%%
-xychart-beta
-    title "Flights (blue bars) and thousands of miles (orange line) per year"
-    x-axis [2019, 2020, 2021, 2022, 2023, 2024, 2025, "2026 YTD"]
-    y-axis "Flights / k-miles" 0 --> 60
-    bar [9, 12, 5, 11, 29, 26, 27, 15]
-    line [31.1, 23.6, 7.8, 17.3, 54.9, 47.9, 45.7, 26.5]
-```
-
-```mermaid
-%%{init: {"themeVariables": {"pie1": "#4169E1", "pie2": "#F59E0B", "pie3": "#10B981", "pie4": "#A855F7", "pie5": "#EF4444", "pie6": "#06B6D4", "pie7": "#64748B", "pie8": "#EC4899", "pie9": "#84CC16", "pie10": "#F97316", "pieSectionTextColor": "#ffffff", "pieOpacity": "0.95"}}}%%
-pie showData
-    title Where my flights go
-    "Within North America" : 74
-    "Within Asia" : 28
-    "Transpacific" : 15
-    "Asia ⇄ Europe & Middle East" : 6
-    "Transatlantic" : 5
-    "Within Europe" : 3
-    "Australia & Oceania" : 3
-```
-
-```mermaid
-%%{init: {"xyChart": {"height": 320}, "themeVariables": {"xyChart": {"plotColorPalette": "#4169E1"}}}}%%
-xychart-beta horizontal
-    title "Top airlines by flights"
-    x-axis ["United Airlines", "American Airlines", "Alaska Airlines", "Delta Air Lines", "China Eastern", "Air Canada", "Air China", "Aeroflot"]
-    y-axis "Flights" 0 --> 30
-    bar [27, 24, 16, 13, 8, 8, 6, 4]
-```
-
-```mermaid
-timeline
-    title Through the years
-    2019 : 9 flights · 31.1k mi : First log — SU 207 PVG → SVO : Longest — UA 86 EWR → PVG : First visits to Russia, France, Italy, Qatar & the US
-    2020 : 12 flights · 23.6k mi : Longest — UA 87 PVG → EWR : First visits to Mexico & Japan
-    2021 : 5 flights · 7.8k mi : Longest — DL 284 ICN → DTW : First visit to South Korea
-    2022 : 11 flights · 17.3k mi : Longest — AC 27 YYZ → ICN : First visits to the UK & Canada
-    2023 : 29 flights · 54.9k mi : Longest — UA 60 SFO → MEL : First visits to Australia, Hong Kong & Ireland
-    2024 : 26 flights · 47.9k mi : Longest — CX 806 HKG → ORD : First visit to Switzerland
-    2025 : 27 flights · 45.7k mi : Longest — DL 388 PVG → DTW : First visit to Germany : AS 65 milk run
-    2026 : 15 flights · 26.5k mi so far : Longest — UA 857 SFO → PVG : 6 more booked
-```
 
 ## 🎲 Flight Deck Trivia
 
